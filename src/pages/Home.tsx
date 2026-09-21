@@ -11,8 +11,8 @@ const photos = {
   heroAlternateMobile: '/assets/Images/NightView.webp',
   heroThird: '/assets/Images/building.webp',
   heroThirdMobile: '/assets/Images/Buildingshot.webp',
-  heroFourth: '/assets/Images/LemHotelVenue.webp',
-  heroFourthMobile: '/assets/Images/LemHotelVenue.webp',
+  heroFourth: '/assets/Images/restaurant1.webp',
+  heroFourthMobile: '/assets/Images/restaurant1.webp',
   heroFifth: '/assets/Images/Stage.webp',
   heroFifthMobile: '/assets/Images/Stage.webp',
   room: '/assets/Images/room1.webp', 
@@ -52,10 +52,10 @@ const culturalTours = [
 
 const heroImages = [
   { desktop: photos.heroThird, mobile: photos.heroThirdMobile },
-  { desktop: photos.hero, mobile: photos.heroMobile },  
+  { desktop: photos.heroFifth, mobile: photos.heroFifthMobile },
   { desktop: photos.heroAlternate, mobile: photos.heroAlternateMobile },
   { desktop: photos.heroFourth, mobile: photos.heroFourthMobile },
-  { desktop: photos.heroFifth, mobile: photos.heroFifthMobile },
+  { desktop: photos.hero, mobile: photos.heroMobile },  
 ];
 
 const services = [
